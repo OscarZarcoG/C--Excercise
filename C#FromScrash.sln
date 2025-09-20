@@ -1,9 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36429.23 d17.14
+VisualStudioVersion = 17.14.36429.23
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp", "ConsoleApp\ConsoleApp.csproj", "{D7FED7E7-868F-42A6-ACEB-35901BCDB321}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "variables", "variables\variables.csproj", "{4D6FA210-D38B-4322-B631-ADBBAC0C5B4C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Methods", "Methods\Methods.csproj", "{1905E676-BB3A-4DB2-8DE7-A35AD167DB54}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ControlFlowStatements", "ControlFlowStatements\ControlFlowStatements.csproj", "{69C3BB14-5B91-4407-8227-FC5A02B90094}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +21,18 @@ Global
 		{D7FED7E7-868F-42A6-ACEB-35901BCDB321}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D7FED7E7-868F-42A6-ACEB-35901BCDB321}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D7FED7E7-868F-42A6-ACEB-35901BCDB321}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4D6FA210-D38B-4322-B631-ADBBAC0C5B4C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D6FA210-D38B-4322-B631-ADBBAC0C5B4C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D6FA210-D38B-4322-B631-ADBBAC0C5B4C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D6FA210-D38B-4322-B631-ADBBAC0C5B4C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1905E676-BB3A-4DB2-8DE7-A35AD167DB54}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1905E676-BB3A-4DB2-8DE7-A35AD167DB54}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1905E676-BB3A-4DB2-8DE7-A35AD167DB54}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1905E676-BB3A-4DB2-8DE7-A35AD167DB54}.Release|Any CPU.Build.0 = Release|Any CPU
+		{69C3BB14-5B91-4407-8227-FC5A02B90094}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{69C3BB14-5B91-4407-8227-FC5A02B90094}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{69C3BB14-5B91-4407-8227-FC5A02B90094}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{69C3BB14-5B91-4407-8227-FC5A02B90094}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

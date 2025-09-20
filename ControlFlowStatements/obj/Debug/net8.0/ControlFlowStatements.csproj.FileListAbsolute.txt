@@ -1,0 +1,15 @@
+C:\Users\oscar\source\repos\C#FromScrash\ControlFlowStatements\bin\Debug\net8.0\ControlFlowStatements.exe
+C:\Users\oscar\source\repos\C#FromScrash\ControlFlowStatements\bin\Debug\net8.0\ControlFlowStatements.deps.json
+C:\Users\oscar\source\repos\C#FromScrash\ControlFlowStatements\bin\Debug\net8.0\ControlFlowStatements.runtimeconfig.json
+C:\Users\oscar\source\repos\C#FromScrash\ControlFlowStatements\bin\Debug\net8.0\ControlFlowStatements.dll
+C:\Users\oscar\source\repos\C#FromScrash\ControlFlowStatements\bin\Debug\net8.0\ControlFlowStatements.pdb
+C:\Users\oscar\source\repos\C#FromScrash\ControlFlowStatements\obj\Debug\net8.0\ControlFlowStatements.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oscar\source\repos\C#FromScrash\ControlFlowStatements\obj\Debug\net8.0\ControlFlowStatements.AssemblyInfoInputs.cache
+C:\Users\oscar\source\repos\C#FromScrash\ControlFlowStatements\obj\Debug\net8.0\ControlFlowStatements.AssemblyInfo.cs
+C:\Users\oscar\source\repos\C#FromScrash\ControlFlowStatements\obj\Debug\net8.0\ControlFlowStatements.csproj.CoreCompileInputs.cache
+C:\Users\oscar\source\repos\C#FromScrash\ControlFlowStatements\obj\Debug\net8.0\ControlFlowStatements.sourcelink.json
+C:\Users\oscar\source\repos\C#FromScrash\ControlFlowStatements\obj\Debug\net8.0\ControlFlowStatements.dll
+C:\Users\oscar\source\repos\C#FromScrash\ControlFlowStatements\obj\Debug\net8.0\refint\ControlFlowStatements.dll
+C:\Users\oscar\source\repos\C#FromScrash\ControlFlowStatements\obj\Debug\net8.0\ControlFlowStatements.pdb
+C:\Users\oscar\source\repos\C#FromScrash\ControlFlowStatements\obj\Debug\net8.0\ControlFlowStatements.genruntimeconfig.cache
+C:\Users\oscar\source\repos\C#FromScrash\ControlFlowStatements\obj\Debug\net8.0\ref\ControlFlowStatements.dll
