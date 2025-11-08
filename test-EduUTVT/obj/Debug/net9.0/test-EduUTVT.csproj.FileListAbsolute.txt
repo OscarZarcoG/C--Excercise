@@ -1,0 +1,15 @@
+C:\Users\oscar\source\repos\C#FromScrash\test-EduUTVT\bin\Debug\net9.0\test-EduUTVT.exe
+C:\Users\oscar\source\repos\C#FromScrash\test-EduUTVT\bin\Debug\net9.0\test-EduUTVT.deps.json
+C:\Users\oscar\source\repos\C#FromScrash\test-EduUTVT\bin\Debug\net9.0\test-EduUTVT.runtimeconfig.json
+C:\Users\oscar\source\repos\C#FromScrash\test-EduUTVT\bin\Debug\net9.0\test-EduUTVT.dll
+C:\Users\oscar\source\repos\C#FromScrash\test-EduUTVT\bin\Debug\net9.0\test-EduUTVT.pdb
+C:\Users\oscar\source\repos\C#FromScrash\test-EduUTVT\obj\Debug\net9.0\test-EduUTVT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oscar\source\repos\C#FromScrash\test-EduUTVT\obj\Debug\net9.0\test-EduUTVT.AssemblyInfoInputs.cache
+C:\Users\oscar\source\repos\C#FromScrash\test-EduUTVT\obj\Debug\net9.0\test-EduUTVT.AssemblyInfo.cs
+C:\Users\oscar\source\repos\C#FromScrash\test-EduUTVT\obj\Debug\net9.0\test-EduUTVT.csproj.CoreCompileInputs.cache
+C:\Users\oscar\source\repos\C#FromScrash\test-EduUTVT\obj\Debug\net9.0\test-EduUTVT.sourcelink.json
+C:\Users\oscar\source\repos\C#FromScrash\test-EduUTVT\obj\Debug\net9.0\test-EduUTVT.dll
+C:\Users\oscar\source\repos\C#FromScrash\test-EduUTVT\obj\Debug\net9.0\refint\test-EduUTVT.dll
+C:\Users\oscar\source\repos\C#FromScrash\test-EduUTVT\obj\Debug\net9.0\test-EduUTVT.pdb
+C:\Users\oscar\source\repos\C#FromScrash\test-EduUTVT\obj\Debug\net9.0\test-EduUTVT.genruntimeconfig.cache
+C:\Users\oscar\source\repos\C#FromScrash\test-EduUTVT\obj\Debug\net9.0\ref\test-EduUTVT.dll
